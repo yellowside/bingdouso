@@ -103,11 +103,9 @@ nav {width:90%;max-width:1000px;margin:auto;height:72px}
                 </form>
                 <div class="super-search-source">
                     <span>切换搜索源：</span>
-                    <a class="super-search-source-item dynamic-iframe-link" data-base-url="https://www.jbsou.cn/?type=netease&name=" target="iframe-player">网易云音乐</a>
-                  <a class="super-search-source-item dynamic-iframe-link" data-base-url="https://www.jbsou.cn/?type=qq&name=" target="iframe-player">QQ音乐</a>
-                  <a class="super-search-source-item dynamic-iframe-link" data-base-url="https://www.jbsou.cn/?type=kugou&name=" target="iframe-player">酷狗音乐</a>
-                  <a class="super-search-source-item dynamic-iframe-link" data-base-url="https://www.jbsou.cn/?type=kuwo&name=" target="iframe-player">酷我音乐</a>
+                    <a class="super-search-source-item dynamic-iframe-link" data-base-url="https://www.musicso.cc/s/" target="iframe-player">musicSo</a>
                   <a class="super-search-source-item dynamic-iframe-link" data-base-url="https://www.52ape.com/go.html?kw=" target="iframe-player">52ape音乐</a>
+                  <a class="super-search-source-item dynamic-iframe-link" data-base-url="https://www.jbsou.cn/?type=qq&name=" target="_blank">煎饼搜</a>
                   <a class="super-search-source-item dynamic-iframe-link" data-base-url="https://flac.music.hi.cn/" target="_blank">无损音乐</a>
                 </div>
             </div>
@@ -225,7 +223,7 @@ document.addEventListener('DOMContentLoaded', function () {
     } else {
         // 没有搜索关键词时显示首页
         const iframe = document.getElementById('player-iframe');
-        if (iframe) iframe.src = 'https://www.jbsou.cn/?type=qq&name=欢喜';
+        if (iframe) iframe.src = 'https://www.musicso.cc/s/欢喜';
     }
 
     // 侧边栏弹出功能（原jQuery逻辑迁移）
